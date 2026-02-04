@@ -1,0 +1,8 @@
+# Temporary files
+temp_*
+*.tmp
+*.bak
+
+# OS files
+.DS_Store
+Thumbs.db
